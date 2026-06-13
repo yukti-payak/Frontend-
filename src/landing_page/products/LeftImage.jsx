@@ -15,7 +15,7 @@ export default function LeftImage({
         </div>
         <div className="col-12 col-md-6 text-center text-md-start">
           <h1 className="p-3">{productName}</h1>
-          <p classNmae="text-muted p-3">{productDescription}</p>
+          <p className="text-muted p-3">{productDescription}</p>
           <div>
             {" "}
             <a href={tryDemo} style={{textDecoration:"none"}}>Try Demo <i className="fa-solid fa-arrow-right"></i></a>
